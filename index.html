@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Assignment</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <span class="tag">JS Assignment</span>
+      <h1>Interactive Web Pages<br/><em>with JavaScript</em></h1>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PART 1 -->
+    <section class="part" id="part1">
+      <div class="part-label">Part 01</div>
+      <h2>JavaScript Basics</h2>
+      <p class="part-desc">Declare student info and log a welcome message to the console.</p>
+      <div class="card">
+        <div class="input-row">
+          <div class="field">
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" placeholder="e.g. Alice" />
+          </div>
+          <div class="field">
+            <label for="courseName">Course Name</label>
+            <input type="text" id="courseName" placeholder="e.g. Frontend Development" />
+          </div>
+          <div class="field">
+            <label for="year">Year</label>
+            <input type="text" id="year" placeholder="e.g. 2025" />
+          </div>
+        </div>
+        <button class="btn" onclick="runPart1()">Run &amp; Log to Console</button>
+        <div class="output" id="output1"></div>
+      </div>
+    </section>
+
+    <!-- PART 2 -->
+    <section class="part" id="part2">
+      <div class="part-label">Part 02</div>
+      <h2>DOM Manipulation</h2>
+      <p class="part-desc">Click the button to change the heading text via the DOM.</p>
+      <div class="card">
+        <h3 id="domHeading">Welcome to my website</h3>
+        <button class="btn" onclick="changeHeading()">Change Heading</button>
+        <button class="btn btn-ghost" onclick="resetHeading()">Reset</button>
+      </div>
+    </section>
+
+    <!-- PART 3 -->
+    <section class="part" id="part3">
+      <div class="part-label">Part 03</div>
+      <h2>Event Handling</h2>
+      <p class="part-desc">Using <code>addEventListener()</code> to respond to user clicks.</p>
+      <div class="card">
+        <button class="btn" id="eventBtn">Click Me!</button>
+        <p class="event-output" id="eventOutput"></p>
+      </div>
+    </section>
+
+    <!-- PART 4 -->
+    <section class="part" id="part4">
+      <div class="part-label">Part 04</div>
+      <h2>Simple Calculator</h2>
+      <p class="part-desc">Enter two numbers to see all four arithmetic results.</p>
+      <div class="card">
+        <div class="input-row">
+          <div class="field">
+            <label for="num1">Number 1</label>
+            <input type="number" id="num1" placeholder="e.g. 10" />
+          </div>
+          <div class="field">
+            <label for="num2">Number 2</label>
+            <input type="number" id="num2" placeholder="e.g. 5" />
+          </div>
+        </div>
+        <button class="btn" onclick="calculate()">Calculate</button>
+        <div class="calc-results" id="calcResults"></div>
+      </div>
+    </section>
+
+    <!-- PART 5 -->
+    <section class="part" id="part5">
+      <div class="part-label">Part 05</div>
+      <h2>To-Do List</h2>
+      <p class="part-desc">Add, complete, and remove tasks. Bonus: mark tasks as done!</p>
+      <div class="card">
+        <div class="todo-input-row">
+          <input type="text" id="taskInput" placeholder="Enter a new task..." />
+          <button class="btn" onclick="addTask()">Add</button>
+        </div>
+        <ul id="taskList"></ul>
+        <p class="empty-state" id="emptyState">No tasks yet. Add one above!</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>JavaScript Assignment &mdash; All 5 Parts Completed</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
